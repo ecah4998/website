@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title> My special person♡</title>
+
+<style>
+
+/* GENERAL */
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fff0f5;
+    font-family: Georgia, serif;
+    text-align: center;
+    color: #80566b;
+    margin: 0;
+    padding: 30px 15px;
+}
+
+.container {
+    background: white;
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 40px 25px;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px #eacbd8;
+}
+
+h1, h2, h3 {
+    color: #d88eae;
+}
+
+p {
+    line-height: 1.8;
+}
+
+button {
+    background: #e9a9c2;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    font-family: Georgia, serif;
+    margin: 8px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #d88eae;
+    transform: translateY(-3px);
+}
+
+.hidden {
+    display: none;
+}
+
+.small {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #c58ba5;
+}
+
+
+/* WELCOME */
+
+.welcome {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bow {
+    font-size: 55px;
+}
+
+.welcome h1 {
+    font-size: 42px;
+}
+
+
+/* MAIN SECTIONS */
+
+.section {
+    background: white;
+    max-width: 550px;
+    margin: 35px auto;
+    padding: 45px 25px;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px #eacbd8;
+}
+
+
+/* MEMORIES */
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.photo {
+    background: #fff7fa;
+    padding: 10px;
+    width: 145px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ead5df;
+}
+
+.photo img {
+    width: 100%;
+    height: 135px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.photo p {
+    font-size: 12px;
+}
+
+
+/* REASONS */
+
+.reason-box {
+    background: #fff0f5;
+    border-radius: 15px;
+    padding: 25px;
+    margin-top: 20px;
+    min-height: 90px;
+    line-height: 1.8;
+}
+
+
+/* LETTER */
+
+.letter {
+    background: #fff7fa;
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 20px;
+    line-height: 2;
+    text-align: left;
+}
+
+.envelope {
+    font-size: 60px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.envelope:hover {
+    transform: scale(1.1);
+}
+
+
+/* FINAL */
+
+.final {
+    background: #fce4ed;
+    padding: 45px 20px;
+    border-radius: 25px;
+    margin: 35px auto;
+    max-width: 550px;
+}
+
+.final h1 {
+    font-size: 35px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 450px) {
+
+    .welcome h1 {
+        font-size: 34px;
+    }
+
+    .container, .section {
+        padding: 30px 18px;
+    }
+
+    .photo {
+        width: 125px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- WELCOME PAGE -->
+
+<div class="welcome" id="welcome">
+
+    <div class="container">
+
+        <div class="bow">🎀</div>
+
+        <p class="small">A LITTLE SURPRISE FOR YOU</p>
+
+        <h1> Hello Dalisa! ♡</h1>
+
+        <p>
+            urang ada buat sedikit benda yang amazed cieh
+        </p>
+
+        <p> Sedia guys?</p>
+
+        <button onclick="enterWebsite()">
+            Buka sini 💌 takan ni
+        </button>
+
+        <p class="small">made with love ♡</p>
+
+    </div>
+
+</div>
+
+
+
+<!-- MAIN WEBSITE -->
+
+<div id="main" class="hidden">
+
+
+<!-- ABOUT -->
+
+<div class="section">
+
+    <p class="small">A LITTLE INTRODUCTION</p>
+
+    <h1>To My Favourite Person ♡</h1>
+
+    <p>
+        I just wanna tell u that being friend with u was the best chapter of my life , urang na pernah tefikir pun yang one day urang akan dapat kawan yang baik and ikhlas macam iya .urang besyukur berabis yang tani bekawan walaupun na lama mana tapi i hope we still can build more memories tgt in the future insha Allah . and na pernah telintas pun di fikiran urang yang one day kita boleh jadi stranger and i hope benda tu na terjadi sih...
+    </p>
+
+    <p>
+        Thank you for being part of my life , for all the laughter, conversations and beautiful memories.Thank you for accepting me to become ur friend and thank you for the 3 years journey and im still looking forward for our futures.</p>
+
+    <div class="bow">🩷</div>
+
+</div>
+
+
+
+<!-- MEMORIES -->
+
+<div class="section">
+
+    <p class="small">OUR LITTLE WORLD</p>
+
+    <h2>Our Memories 📸</h2>
+
+    <p>
+       Sedikit moment yang urang na akan lupakan 
+    </p>
+
+    <div class="gallery">
+
+        <div class="photo">
+            <img src="./photo1.jpg.jpeg" alt="Memory 1">
+            <p> Fasa baru kan rapat rapat gitu ni guys ♡</p>
+        </div>
+
+        <div class="photo">
+            <img src="./photo2.jpg.jpeg" alt="Memory 2">
+            <p> ani mua barai sikit guys tapi sokay masih nampak comel</p>
+        </div>
+
+        <div class="photo">
+            <img src="./photo3.jpg.jpeg" alt="Memory 3">
+            <p> ani menunjukkan how swag we are</p>
+        </div>
+
+    </div>
+
+    <p class="small">
+        MORE MEMORIES TO COME...
+    </p>
+
+</div>
+
+
+
+<!-- REASONS -->
+
+<div class="section">
+
+    <p class="small">A LITTLE REMINDER</p>
+
+    <h2>Why You're Special ♡</h2>
+
+    <p>
+        Click the buttons to discover
+        a little message.
+    </p>
+
+    <button onclick="showReason(0)">01 ♡</button>
+
+    <button onclick="showReason(1)">02 ♡</button>
+
+    <button onclick="showReason(2)">03 ♡</button>
+
+    <button onclick="showReason(3)">04 ♡</button>
+
+    <button onclick="showReason(4)">05 ♡</button>
+
+    <div class="reason-box" id="reason">
+        Choose a number, bestie! ♡
+    </div>
+
+</div>
+
+
+
+<!-- LETTER -->
+
+<div class="section">
+
+    <p class="small">SOMETHING FROM MY HEART</p>
+
+    <h2>A Little Letter For You 💌</h2>
+
+    <p>
+        I have something to tell you...
+    </p>
+
+    <div class="envelope" onclick="openLetter()">
+        💌
+        <p style="font-size:14px;">
+            Click to open your letter
+        </p>
+    </div>
+
+    <div id="letter" class="letter hidden">
+
+        <h3> Dear hadirah yang imut cantik comel , </h3>
+
+        <p>
+            First of all , thank you for being
+            part of my life.
+        </p>
+
+        <p>
+            Thank you for everything that u had done in my life yang dah ubah diri urang yang dulu jadi yang masani , semua tu na kan jadi if nada u.
+        </p>
+
+        <p>
+            I hope you know that you know yang urang berabis appreciated semua yang u dah buat and really grateful for ur presence.
+        </p>
+
+        <p>
+            No matter how busy and hard life gets , I hope we will always make time for each other and kita masih tau kemana kita kan balik when we get tired or bored with lifes. urang harap jua walau apa jadi sekalipun masih ada ruang difikiran tani untuk sentiasa ingat yang this fs masih wujud.
+        </p>
+
+        <h3>With lots of love, </h3>
+
+        <p>Your bestie yang imut ♡ </p>
+
+    </div>
+
+</div>
+
+
+
+<!-- FINAL MESSAGE -->
+
+<div class="final">
+
+    <div class="bow">🎀</div>
+
+    <p class="small">ONE LAST THING...</p>
+
+    <h1> Just to let u know that im lucky to have u in my life♡ </h1>
+
+    <p>
+        Thank you for being my twins my soul my family my home
+        Thank you for being my best bestt besttest besfriend
+    </p>
+
+    <h2> I love you so so so so much and ALWAYSSS! ♡</h2>
+
+    <p>♡ ♡ ♡</p>
+
+</div>
+
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function enterWebsite() {
+
+    document.getElementById("welcome").style.display = "none";
+
+    document.getElementById("main").classList.remove("hidden");
+
+    window.scrollTo(0, 0);
+
+}
+
+
+const reasons = [
+
+    " U always be there for me when i needed♡ ",
+
+    " U able to handle all kind of my attitude and na pernah ngeluh langsung (sikit la ngeluh jk) ",
+
+    " U makes my ordinary day specials ",
+
+    " U dapat buat urang ni jadi diri sendiri when im around u ",
+
+    " U ajar urang banyak benda and u pun banyak juga bagi teguran and all the nasihat that i really need "
+
+];
+
+
+function showReason(number) {
+
+    document.getElementById("reason").innerHTML =
+        reasons[number];
+
+}
+
+
+function openLetter() {
+
+    document.getElementById("letter").classList.toggle("hidden");
+
+}
+
+
+</script>
+
+</body>
+</html>
